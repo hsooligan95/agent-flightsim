@@ -3,3 +3,6 @@ __pycache__/
 .pytest_cache/
 output/corpora/
 output/fuzz/
+
+# Graphify knowledge graph output
+graphify-out/
